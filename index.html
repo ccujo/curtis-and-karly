@@ -509,6 +509,15 @@ a.piece:hover, a.piece:focus-visible{
 .ticket{ background:var(--ivory); color:var(--blue-deep); font-family:var(--f-caps); font-size:10.5px; letter-spacing:.24em; white-space:nowrap; padding:9px 12px 9px 15px; border:1px dashed rgba(61,95,125,.45); transform:rotate(var(--r)); }
 
 /* ==================================================================
+   FAQ
+   ================================================================== */
+.faq{ max-width:600px; margin:0 auto; text-align:center; }
+.qa + .qa{ margin-top:30px; padding-top:30px; border-top:1px solid var(--line); }
+.qa h3{ font-family:var(--f-caps); font-weight:500; font-size:clamp(15px, 2.4vw, 17px); letter-spacing:.12em; line-height:1.5; color:var(--blue-deep); }
+.qa p{ color:var(--ink-soft); font-size:19.5px; margin:10px auto 0; max-width:520px; text-wrap:pretty; }
+.qa strong{ font-weight:600; color:var(--ink); white-space:nowrap; }
+
+/* ==================================================================
    ATTIRE
    ================================================================== */
 .attire{ text-align:center; max-width:620px; margin:0 auto; }
@@ -811,7 +820,7 @@ footer .garland-foot{ width:clamp(560px, 118vw, 1100px); margin:26px 0 0 50%; tr
       <div class="rs" id="rsLoading" hidden><p class="reply-by">Finding your invitation&hellip;</p></div>
 
       <div class="rs" id="rsFind">
-        <p class="reply-by">The favour of a reply is requested<br>by <strong>April 24, 2027</strong></p>
+        <p class="reply-by">The favour of a reply is requested<br>by <strong>April 1, 2027</strong></p>
         <form id="findForm" novalidate>
           <div class="field">
             <label class="field-label" for="findName">Find your invitation <small>(first &amp; last name)</small></label>
@@ -849,7 +858,7 @@ footer .garland-foot{ width:clamp(560px, 118vw, 1100px); margin:26px 0 0 50%; tr
         </div>
         <button type="submit" class="btn-solid" id="rsvpBtn">Send Reply</button>
         <p class="form-error" id="rsvpError" role="alert"></p>
-        <p class="reply-foot">Kindly reply by April 24, 2027 &middot; <button type="button" class="link-btn" id="notYou">Not you?</button></p>
+        <p class="reply-foot">Kindly reply by April 1, 2027 &middot; <button type="button" class="link-btn" id="notYou">Not you?</button></p>
       </form>
 
       <div class="rs reply-success" id="rsDone" hidden aria-live="polite">
@@ -1141,6 +1150,35 @@ footer .garland-foot{ width:clamp(560px, 118vw, 1100px); margin:26px 0 0 50%; tr
       <h3>Ivey Spencer Leadership Centre</h3>
       <p>551 Windermere Road</p>
       <a href="https://www.google.com/maps/search/?api=1&query=Ivey+Spencer+Leadership+Centre+551+Windermere+Road+London+Ontario" target="_blank" rel="noopener">View on map</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================================================================
+     FAQ
+     ================================================================== -->
+<section id="faq" aria-label="Frequently asked questions">
+  <header class="sec-head reveal">
+    <p class="pre">good to know</p>
+    <h2>FAQ</h2>
+    <span class="rule"></span>
+  </header>
+  <div class="faq reveal">
+    <div class="qa">
+      <h3>When should we RSVP by?</h3>
+      <p>To help us finalize all the details for our big day, please RSVP by <strong>April 1, 2027</strong>. If we don't receive your RSVP by then, we'll unfortunately have to mark you as unable to attend.</p>
+    </div>
+    <div class="qa">
+      <h3>Can I bring a plus-one?</h3>
+      <p>Due to our venue capacity and planned guest count, we are only able to accommodate the guests specifically named on your invitation. Thank you so much for understanding!</p>
+    </div>
+    <div class="qa">
+      <h3>Are kids invited?</h3>
+      <p>We love your little ones! However, we've chosen to make our wedding an adults-only celebration. We hope you'll enjoy the night off and celebrate with us!</p>
+    </div>
+    <div class="qa">
+      <h3>What about gifts?</h3>
+      <p>Your presence is the best present, but if you'd like to spoil us anyway, a small contribution toward our honeymoon would mean the world.</p>
     </div>
   </div>
 </section>
