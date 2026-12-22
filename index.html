@@ -294,6 +294,7 @@ a.piece:hover, a.piece:focus-visible{
 .p-rsvp   { --x:3%;  --y:52.5%;--w:62%; --r:3deg;  z-index:3; }
 .p-attire { --x:8%;  --y:70%;  --w:38%; --r:-5deg; z-index:2; }
 .p-stay   { --x:52%; --y:70%;  --w:46%; --r:6deg;  z-index:2; }
+.p-faq    { --x:9%;  --y:80%;  --w:37%; --r:4deg;  z-index:2; }
 .p-swans  { --x:47%; --y:83%;  --w:46%; --r:0deg;  z-index:1; }
 .p-seal1  { --x:40%; --y:66%;  --w:15%; --r:-12deg; z-index:5; }
 .p-seal2  { --x:82%; --y:30%;  --w:13%; --r:20deg; z-index:2; }
@@ -308,6 +309,7 @@ a.piece:hover, a.piece:focus-visible{
   .p-rsvp   { --x:67%;  --y:51%; --w:28%; --r:5deg; }
   .p-attire { --x:24%;  --y:61%; --w:12.5%; --r:-6deg; }
   .p-stay   { --x:44%;  --y:76%; --w:16%; --r:7deg; }
+  .p-faq    { --x:26.5%; --y:81%; --w:13%; --r:4deg; }
   .p-swans  { --x:84%;  --y:34%; --w:14%; --r:0deg; }
   .p-seal1  { --x:30%;  --y:47%; --w:6%;  --r:-12deg; }
   .p-seal2  { --x:63%;  --y:44%; --w:5.5%; --r:20deg; }
@@ -394,10 +396,11 @@ a.piece:hover, a.piece:focus-visible{
 .p-rsvp .envc .lbl i{ display:block; font-style:normal; font-family:var(--f-caps); font-size:3.4cqw; letter-spacing:.3em; color:var(--blue-deep); margin-top:2cqw; }
 .p-rsvp .envc .gseal{ position:absolute; left:50%; top:47%; width:20%; transform:translate(-50%,-50%); }
 
-/* attire — small card */
-.p-attire .chip{ background:var(--grain), var(--ivory); padding:16% 9% 14%; text-align:center; }
-.p-attire .chip b{ display:block; font-family:var(--f-script); font-weight:400; font-size:20cqw; line-height:1; }
-.p-attire .chip i{ display:block; margin-top:4cqw; font-style:normal; font-family:var(--f-caps); font-size:6.2cqw; letter-spacing:.2em; color:var(--blue-deep); line-height:1.5; }
+/* attire and FAQ — small cards */
+.chip{ background:var(--grain), var(--ivory); padding:16% 9% 14%; text-align:center; }
+.p-faq .chip b{ font-size:17cqw; }
+.chip b{ display:block; font-family:var(--f-script); font-weight:400; font-size:20cqw; line-height:1; }
+.chip i{ display:block; margin-top:4cqw; font-style:normal; font-family:var(--f-caps); font-size:6.2cqw; letter-spacing:.2em; color:var(--blue-deep); line-height:1.5; }
 
 /* travel — luggage tag */
 .p-stay .ltag{
@@ -967,6 +970,14 @@ footer .garland-foot{ width:clamp(560px, 118vw, 1100px); margin:26px 0 0 50%; tr
     <a class="piece p-stay" href="#stay" aria-label="Travel and stay">
       <svg class="string" viewBox="0 0 60 60" aria-hidden="true"><path d="M58 30 C 40 6, 16 50, 2 20" fill="none" stroke="#B9A57E" stroke-width="2.2" stroke-linecap="round"/></svg>
       <div class="ltag"><b>Travel &amp; Stay</b><i>where to stay</i></div>
+    </a>
+
+    <!-- faq -->
+    <a class="piece p-faq" href="#faq" aria-label="Frequently asked questions">
+      <div class="chip">
+        <b>Questions</b>
+        <i>FAQ &middot; tap here</i>
+      </div>
     </a>
 
     <span class="piece p-swans flat" aria-hidden="true"><img data-art="swans" alt=""></span>
