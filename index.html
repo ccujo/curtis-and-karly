@@ -450,6 +450,9 @@ a.piece:hover, a.piece:focus-visible{
 .polaroid:nth-child(4){ --r:3deg; --x:-1%; --y:-8px; z-index:2; }
 .polaroid:nth-child(5){ --r:-4deg; --x:-4%; --y:-26px; z-index:3; }
 .polaroid:nth-child(6){ --r:-2deg; --x:-2%; --y:6px; z-index:2; }
+.polaroid:nth-child(7){ --r:-3deg; --x:-2%; --y:-14px; z-index:3; }
+.polaroid:nth-child(8){ --r:3deg; --x:-3%; --y:-22px; z-index:4; }
+.polaroid:nth-child(9){ --r:4deg; --x:-3%; --y:4px; z-index:3; }
 .tape{
   position:absolute; z-index:3; top:-14px; left:50%;
   width:96px; height:28px; transform:translateX(-50%) rotate(-4deg);
@@ -462,6 +465,7 @@ a.piece:hover, a.piece:focus-visible{
 .collage .art-sticker.key{ width:clamp(56px, 9vw, 100px); right:-3%; bottom:-2%; transform:rotate(18deg); }
 @media (max-width:760px){
   .collage{ grid-template-columns:repeat(2, 1fr); max-width:430px; }
+  .polaroid:nth-child(9){ grid-column:1 / -1; width:53%; justify-self:center; --x:0%; }
   .tape{ width:70px; height:22px; top:-11px; }
 }
 
@@ -907,7 +911,7 @@ footer .garland-foot{ width:clamp(560px, 118vw, 1100px); margin:26px 0 0 50%; tr
           <path d="M14 140 L200 20 L386 140 Z" fill="url(#liner)" stroke="#8EAAC6" stroke-width="7" stroke-linejoin="round"/>
           <rect x="14" y="140" width="372" height="186" rx="4" fill="#6F93B5"/>
         </svg>
-        <div class="pol"><div class="photo"><!-- <img src="photos/us.jpg" alt="..."> --></div></div>
+        <div class="pol"><div class="photo"><img src="photos/us.webp" width="480" height="480" alt=""></div></div>
         <svg viewBox="0 0 400 330" aria-hidden="true">
           <path d="M14 140 L200 236 L386 140 L386 322 Q386 326 382 326 L18 326 Q14 326 14 322 Z" fill="#8AA8C6"/>
           <path d="M14 326 L178 222 M386 326 L222 222" stroke="rgba(40,65,90,.18)" stroke-width="1.4"/>
@@ -973,12 +977,15 @@ footer .garland-foot{ width:clamp(560px, 118vw, 1100px); margin:26px 0 0 50%; tr
     </header>
 
     <div class="collage reveal">
-      <figure class="polaroid"><span class="tape"></span><div class="photo"><!-- <img src="photos/us-1.jpg" alt="..."> --></div></figure>
-      <figure class="polaroid"><span class="tape sage"></span><div class="photo"><!-- <img src="photos/us-2.jpg" alt="..."> --></div></figure>
-      <figure class="polaroid"><span class="tape"></span><div class="photo"><!-- <img src="photos/us-3.jpg" alt="..."> --></div></figure>
-      <figure class="polaroid"><span class="tape sage"></span><div class="photo"><!-- <img src="photos/us-4.jpg" alt="..."> --></div></figure>
-      <figure class="polaroid"><span class="tape"></span><div class="photo"><!-- <img src="photos/us-5.jpg" alt="..."> --></div></figure>
-      <figure class="polaroid"><span class="tape sage"></span><div class="photo"><!-- <img src="photos/us-6.jpg" alt="..."> --></div></figure>
+      <figure class="polaroid"><span class="tape"></span><div class="photo"><img src="photos/us-1.webp" width="720" height="900" loading="lazy" alt="Curtis and Karly in front of the Eiffel Tower in Paris"></div></figure>
+      <figure class="polaroid"><span class="tape sage"></span><div class="photo"><img src="photos/us-2.webp" width="720" height="900" loading="lazy" alt="Karly and Curtis embracing on the beach at golden hour"></div></figure>
+      <figure class="polaroid"><span class="tape"></span><div class="photo"><img src="photos/us-3.webp" width="720" height="900" loading="lazy" alt="Karly and Curtis by the lake"></div></figure>
+      <figure class="polaroid"><span class="tape sage"></span><div class="photo"><img src="photos/us-4.webp" width="720" height="900" loading="lazy" alt="Curtis and Karly on a terrace overlooking the mountains"></div></figure>
+      <figure class="polaroid"><span class="tape"></span><div class="photo"><img src="photos/us-5.webp" width="720" height="900" loading="lazy" alt="Karly showing her engagement ring beside Curtis, with the Eiffel Tower lit up behind them"></div></figure>
+      <figure class="polaroid"><span class="tape sage"></span><div class="photo"><img src="photos/us-6.webp" width="720" height="900" loading="lazy" alt="Curtis and Karly smiling with their arms around each other"></div></figure>
+      <figure class="polaroid"><span class="tape"></span><div class="photo"><img src="photos/us-7.webp" width="720" height="900" loading="lazy" alt="Karly hugging Curtis from behind in a mirror selfie"></div></figure>
+      <figure class="polaroid"><span class="tape sage"></span><div class="photo"><img src="photos/us-8.webp" width="720" height="900" loading="lazy" alt="Karly leaning on Curtis on a patio at night"></div></figure>
+      <figure class="polaroid"><span class="tape"></span><div class="photo"><img src="photos/us-9.webp" width="720" height="900" loading="lazy" alt="Curtis and Karly watching the sun set over the water"></div></figure>
       <img class="art-sticker swans" data-art="swans" alt="">
       <img class="art-sticker key" data-art="key" alt="">
     </div>
